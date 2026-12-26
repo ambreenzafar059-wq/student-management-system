@@ -1,2 +1,3 @@
-# week-10-student-portal
+# Student Management System
 
+A Streamlit application for managing student records.
